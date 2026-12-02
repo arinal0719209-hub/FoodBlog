@@ -53,7 +53,7 @@
     <!-- Banner / Hero Section -->
 <div class="p-5 mb-4 rounded-3 text-white text-center position-relative overflow-hidden shadow hero-banner">
     <div class="container-fluid py-5 z-1 position-relative">
-        <h1 class="display-4 fw-bold mb-3">Selamat Datang di Fo</h1>
+        <h1 class="display-4 fw-bold mb-3">Selamat Datang di FoodBlog</h1>
         <p class="fs-5 mb-4 col-lg-8 mx-auto">Temukan berbagai resep makanan sederhana dan lezat.</p>
         <a href="#artikel" class="btn btn-warning btn-lg px-4 text-white fw-bold">Lihat Resep</a>
     </div>
